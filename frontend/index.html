@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Music PDF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Gerar PDFs da Música</h1>
+    <input id="ytUrl" type="text" placeholder="Cole a URL do YouTube aqui">
+    <button id="openModal">GERAR PDF</button>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+    <h2>Opções</h2>
+    <label><input type="checkbox" id="score"> Gerar Partitura</label>
+    <label><input type="checkbox" id="lyrics"> Gerar Letra</label>
+    <button id="process">PROCESSAR</button>
+    <button id="closeModal" class="close">Fechar</button>
+    <div id="status"></div>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
